@@ -1,5 +1,5 @@
 def main():
-    file_name=input("File name:").strip().lower()
+    file_name = input("File name:").strip().lower()
 
     if file_name.endswith(".gif"):
         print("image/gif")
@@ -22,5 +22,6 @@ def main():
     else:
         print("application/octet-stream")
 
-if __name__=="__main__":
+
+if __name__ == "__main__":
     main()
